@@ -1,3 +1,6 @@
+> [!NOTE]
+> This repository has been archived. The AI SDK and Vercel AI Gateway now have built in support for building [realtime voice agents](https://vercel.com/blog/realtime-voice-agents-on-ai-gateway), and the approach in this repository isn't recommended.
+
 # [Swift](https://swift-ai.vercel.app)
 
 Swift is a fast AI voice assistant.
